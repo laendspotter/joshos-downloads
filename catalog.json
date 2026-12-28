@@ -1,8 +1,8 @@
 {
     "launcher":  {
-                     "version":  "1.0.0",
-                     "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/joshos-v1.0.0/joshos.exe",
-                     "sha256":  "1640bef476bfdaa2bde68599d4ccb26de2185e043cffe77860557dca1acb01ef"
+                     "version":  "1.0.1",
+                     "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/joshos-v1.0.1/joshos.exe",
+                     "sha256":  "32866451bb397ecab9fc2bb0d9e50f58b38d79674ece60e77ca7f724cb66cb7f"
                  },
     "modules":  [
                     {
@@ -22,7 +22,10 @@
                                           "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.0/zack-1.0.0.zip",
                                           "size":  2161515
                                       }
-                                  ]
+                                  ],
+                        "needsMsfs":  false,
+                        "status":  "dev",
+                        "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
                     },
                     {
                         "id":  "thermik",
@@ -41,7 +44,10 @@
                                           "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/thermik-v1.0.0/thermik-1.0.0.zip",
                                           "size":  11846732
                                       }
-                                  ]
+                                  ],
+                        "needsMsfs":  true,
+                        "status":  "",
+                        "hinweis":  ""
                     },
                     {
                         "id":  "wt9",
@@ -60,7 +66,10 @@
                                           "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/wt9-v0.4.2/wt9-0.4.2.zip",
                                           "size":  66181792
                                       }
-                                  ]
+                                  ],
+                        "needsMsfs":  false,
+                        "status":  "",
+                        "hinweis":  ""
                     },
                     {
                         "id":  "knotenwerk",
@@ -79,7 +88,10 @@
                                           "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/knotenwerk-v1.0.0/knotenwerk-1.0.0.zip",
                                           "size":  1322783
                                       }
-                                  ]
+                                  ],
+                        "needsMsfs":  false,
+                        "status":  "",
+                        "hinweis":  ""
                     }
                 ]
 }
