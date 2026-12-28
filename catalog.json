@@ -42,6 +42,25 @@
                                           "size":  11846732
                                       }
                                   ]
+                    },
+                    {
+                        "id":  "wt9",
+                        "name":  "WT9 Dynamic D-MHIJ",
+                        "desc":  "WT9 Dynamic D-MHIJ für Microsoft Flight Simulator",
+                        "type":  "msfs",
+                        "version":  "0.4.2",
+                        "fingerprint":  "d9dadec141d783e4ba094c9e3f816c15992ce24e2c44417304e90cb73b6784ff",
+                        "folder":  "hangar404-wt9dynamic",
+                        "exe":  null,
+                        "notes":  "D-MHIJ als Einzelpaket, mit neuer Haube und Kennung, Motorton aus eigenen Aufnahmen",
+                        "size":  159058566,
+                        "sha256":  "969fee8c5511df6f5d94820df17eaefb4cf5ee78c4ce3f3b29e17ce4fee7cd15",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/wt9-v0.4.2/wt9-0.4.2.zip",
+                                          "size":  66181792
+                                      }
+                                  ]
                     }
                 ]
 }
