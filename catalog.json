@@ -23,6 +23,25 @@
                                           "size":  2161515
                                       }
                                   ]
+                    },
+                    {
+                        "id":  "thermik",
+                        "name":  "thermik",
+                        "desc":  "thermik-sim für msfs: aufwinde zum kreisen mit radar",
+                        "type":  "app",
+                        "version":  "1.0.0",
+                        "fingerprint":  "a8dbd33f652c1e0d8faf4e6b2bff093e92e57077cf0212ea667aa6ca553e9e16",
+                        "folder":  "thermik",
+                        "exe":  "thermik.exe",
+                        "notes":  "erste version",
+                        "size":  27609764,
+                        "sha256":  "804b30411f7c71f0e7ebc85d48cc0eceaa21ad5f6155811daae596ea044b5280",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/thermik-v1.0.0/thermik-1.0.0.zip",
+                                          "size":  11846732
+                                      }
+                                  ]
                     }
                 ]
 }
