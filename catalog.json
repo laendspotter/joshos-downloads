@@ -5,6 +5,24 @@
                      "sha256":  "1640bef476bfdaa2bde68599d4ccb26de2185e043cffe77860557dca1acb01ef"
                  },
     "modules":  [
-
+                    {
+                        "id":  "zack",
+                        "name":  "zack",
+                        "desc":  "launcher + mac-look für windows",
+                        "type":  "app",
+                        "version":  "1.0.0",
+                        "fingerprint":  "9163b4d29df28e64d2550754add0ca41ecdd9d9bfaf4cf2595ff04d6a84f4ee2",
+                        "folder":  "zack",
+                        "exe":  "zack.exe",
+                        "notes":  "erste version",
+                        "size":  4544430,
+                        "sha256":  "9c38d7e174a18e849b5ec20543add3a3d695a6bb5126c85cfe29fcd21debfebe",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.0/zack-1.0.0.zip",
+                                          "size":  2161515
+                                      }
+                                  ]
+                    }
                 ]
 }
