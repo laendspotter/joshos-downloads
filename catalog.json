@@ -1,8 +1,8 @@
 {
     "launcher":  {
-                     "version":  "1.0.1",
-                     "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/joshos-v1.0.1/joshos.exe",
-                     "sha256":  "32866451bb397ecab9fc2bb0d9e50f58b38d79674ece60e77ca7f724cb66cb7f"
+                     "version":  "1.0.2",
+                     "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/joshos-v1.0.2/joshos.exe",
+                     "sha256":  "f8f8eeaf6baa890b9715cce45ac4a8fe533b45ea5c1732bbfb565f715dacb448"
                  },
     "modules":  [
                     {
