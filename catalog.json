@@ -61,6 +61,25 @@
                                           "size":  66181792
                                       }
                                   ]
+                    },
+                    {
+                        "id":  "knotenwerk",
+                        "name":  "knotenwerk",
+                        "desc":  "pixel-puzzle: straßen stapeln, bis der verkehr fließt",
+                        "type":  "app",
+                        "version":  "1.0.0",
+                        "fingerprint":  "bccbbcf94d5a05ecdc6420d66abc00a1817d5d82deac94004537fd20c17c9c5b",
+                        "folder":  "knotenwerk",
+                        "exe":  "knotenwerk.exe",
+                        "notes":  "erste version: 100 level, sechs brückenhöhen, weltkarte",
+                        "size":  3190571,
+                        "sha256":  "62711ec283205c6a7d810c41f47b36f9c1f3e3e0e48cfc8969d195e13b03b1e7",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/knotenwerk-v1.0.0/knotenwerk-1.0.0.zip",
+                                          "size":  1322783
+                                      }
+                                  ]
                     }
                 ]
 }
