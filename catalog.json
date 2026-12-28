@@ -6,28 +6,6 @@
                  },
     "modules":  [
                     {
-                        "id":  "zack",
-                        "name":  "zack",
-                        "desc":  "launcher + mac-look für windows",
-                        "type":  "app",
-                        "version":  "1.0.0",
-                        "fingerprint":  "9163b4d29df28e64d2550754add0ca41ecdd9d9bfaf4cf2595ff04d6a84f4ee2",
-                        "folder":  "zack",
-                        "exe":  "zack.exe",
-                        "notes":  "erste version",
-                        "size":  4544430,
-                        "sha256":  "9c38d7e174a18e849b5ec20543add3a3d695a6bb5126c85cfe29fcd21debfebe",
-                        "parts":  [
-                                      {
-                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.0/zack-1.0.0.zip",
-                                          "size":  2161515
-                                      }
-                                  ],
-                        "needsMsfs":  false,
-                        "status":  "dev",
-                        "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
-                    },
-                    {
                         "id":  "thermik",
                         "name":  "thermik",
                         "desc":  "thermik-sim für msfs: aufwinde zum kreisen mit radar",
@@ -92,6 +70,28 @@
                         "needsMsfs":  false,
                         "status":  "",
                         "hinweis":  ""
+                    },
+                    {
+                        "id":  "zack",
+                        "name":  "zack",
+                        "desc":  "launcher + mac-look für windows",
+                        "type":  "app",
+                        "version":  "1.0.1",
+                        "fingerprint":  "8db3ef0aa82a33319910ffedbaf35d7879cc13897c3d4c35e6705fefb0101ed2",
+                        "folder":  "zack",
+                        "exe":  "zack.exe",
+                        "notes":  "insel mit uhr, akku, lautstärke und timer, einstellungen (schrift, farbe, dock, hotkey), neue und animierte hintergründe, kleines popup auf der win-taste im vollbild, fixes",
+                        "size":  4659065,
+                        "sha256":  "687a7b41346649e5d9b04d508d9a6670b719cfa34bb4873fd17b2e452d5199c6",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.1/zack-1.0.1.zip",
+                                          "size":  2201450
+                                      }
+                                  ],
+                        "needsMsfs":  false,
+                        "status":  "dev",
+                        "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
                     }
                 ]
 }
