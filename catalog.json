@@ -98,17 +98,17 @@
                         "name":  "zack",
                         "desc":  "launcher + mac-look für windows",
                         "type":  "app",
-                        "version":  "1.0.4",
-                        "fingerprint":  "f33c50f3648630e6e30e1c9a858d0f29b2e66f63cee524d5e7e4dbbd6f005112",
+                        "version":  "1.0.5",
+                        "fingerprint":  "797217bd4cd04f0aba12ad22a438be6657d536bd79f374e220339e24e9e37304",
                         "folder":  "zack",
                         "exe":  "zack.exe",
-                        "notes":  "inselpet, handy-dateien per localsend, fenster an der insel parken, pc wrapped, pc-werte (standardmäßig aus), insel sitzt etwas tiefer",
-                        "size":  5127789,
-                        "sha256":  "93b246c6abe00b7f7f368dd0ccc545af752b8d67a00f690091d844bb42ade5a3",
+                        "notes":  "inselpet ist wieder raus",
+                        "size":  5109093,
+                        "sha256":  "a6e34b4046b9627bef7b6ac48a7c166e80d396b9010c08f5ef00e2b682a51982",
                         "parts":  [
                                       {
-                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.4/zack-1.0.4.zip",
-                                          "size":  2381167
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.5/zack-1.0.5.zip",
+                                          "size":  2373255
                                       }
                                   ],
                         "needsMsfs":  false,
