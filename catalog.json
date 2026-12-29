@@ -98,17 +98,17 @@
                         "name":  "zack",
                         "desc":  "launcher + mac-look für windows",
                         "type":  "app",
-                        "version":  "1.0.3",
-                        "fingerprint":  "db86a58b40fdb04ad566b181c7a1b1727b5d39ada093116c916f51f7634bd6e9",
+                        "version":  "1.0.4",
+                        "fingerprint":  "f33c50f3648630e6e30e1c9a858d0f29b2e66f63cee524d5e7e4dbbd6f005112",
                         "folder":  "zack",
                         "exe":  "zack.exe",
-                        "notes":  "datei-ablage neben der insel, download-anzeige, zwischenablage-verlauf (v), dateisuche (f), ai-limits fuer claude und codex (limit), akku-popup fuer controller und bluetooth",
-                        "size":  5062515,
-                        "sha256":  "4783b782224cd6f9f8963f149167c131e07603bd0f8074f0c77a49381dfebf1d",
+                        "notes":  "inselpet, handy-dateien per localsend, fenster an der insel parken, pc wrapped, pc-werte (standardmäßig aus), insel sitzt etwas tiefer",
+                        "size":  5127789,
+                        "sha256":  "93b246c6abe00b7f7f368dd0ccc545af752b8d67a00f690091d844bb42ade5a3",
                         "parts":  [
                                       {
-                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.3/zack-1.0.3.zip",
-                                          "size":  2354789
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.4/zack-1.0.4.zip",
+                                          "size":  2381167
                                       }
                                   ],
                         "needsMsfs":  false,
