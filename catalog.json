@@ -92,6 +92,28 @@
                         "needsMsfs":  false,
                         "status":  "dev",
                         "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
+                    },
+                    {
+                        "id":  "umzug",
+                        "name":  "umzug",
+                        "desc":  "programme von c: auf eine andere platte schieben",
+                        "type":  "app",
+                        "version":  "1.0.0",
+                        "fingerprint":  "73d3ae41eec7b8176b67d6d8a38842398dc3c28a50b72338606dba8010032451",
+                        "folder":  "umzug",
+                        "exe":  "umzug.exe",
+                        "notes":  "erster release",
+                        "size":  28160,
+                        "sha256":  "4696075694afebc539190919f8bec25126779c8687f60660ee662afe883c9f4d",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/umzug-v1.0.0/umzug-1.0.0.zip",
+                                          "size":  13161
+                                      }
+                                  ],
+                        "needsMsfs":  false,
+                        "status":  "dev",
+                        "hinweis":  "dev build. schiebt programm-ordner auf eine andere platte, die muss danach immer dran sein."
                     }
                 ]
 }
