@@ -72,28 +72,6 @@
                         "hinweis":  ""
                     },
                     {
-                        "id":  "zack",
-                        "name":  "zack",
-                        "desc":  "launcher + mac-look für windows",
-                        "type":  "app",
-                        "version":  "1.0.2",
-                        "fingerprint":  "d8486a74de273f994117e8ca45b43e684fc92b14d3f12002f23e1ece8c7c3e40",
-                        "folder":  "zack",
-                        "exe":  "zack.exe",
-                        "notes":  "insel wird nicht mehr abgeschnitten (anruf, lied, liedtext, ai untereinander), ai-logos und detailzeile, liedtext besser lesbar, ai einrichten in den einstellungen, leiser gong + aufklappen wenn die ai dich braucht",
-                        "size":  4865572,
-                        "sha256":  "d24ef642932dcec6b4d65a7ba0b6c39447aa3dbaab1f3323a5ab40824b847ce2",
-                        "parts":  [
-                                      {
-                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.2/zack-1.0.2.zip",
-                                          "size":  2279925
-                                      }
-                                  ],
-                        "needsMsfs":  false,
-                        "status":  "dev",
-                        "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
-                    },
-                    {
                         "id":  "umzug",
                         "name":  "umzug",
                         "desc":  "programme von c: auf eine andere platte schieben",
@@ -114,6 +92,28 @@
                         "needsMsfs":  false,
                         "status":  "dev",
                         "hinweis":  "dev build. schiebt programm-ordner auf eine andere platte, die muss danach immer dran sein."
+                    },
+                    {
+                        "id":  "zack",
+                        "name":  "zack",
+                        "desc":  "launcher + mac-look für windows",
+                        "type":  "app",
+                        "version":  "1.0.3",
+                        "fingerprint":  "db86a58b40fdb04ad566b181c7a1b1727b5d39ada093116c916f51f7634bd6e9",
+                        "folder":  "zack",
+                        "exe":  "zack.exe",
+                        "notes":  "datei-ablage neben der insel, download-anzeige, zwischenablage-verlauf (v), dateisuche (f), ai-limits fuer claude und codex (limit), akku-popup fuer controller und bluetooth",
+                        "size":  5062515,
+                        "sha256":  "4783b782224cd6f9f8963f149167c131e07603bd0f8074f0c77a49381dfebf1d",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.3/zack-1.0.3.zip",
+                                          "size":  2354789
+                                      }
+                                  ],
+                        "needsMsfs":  false,
+                        "status":  "dev",
+                        "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
                     }
                 ]
 }
