@@ -98,17 +98,17 @@
                         "name":  "zack",
                         "desc":  "launcher + mac-look für windows",
                         "type":  "app",
-                        "version":  "1.0.7",
-                        "fingerprint":  "fd032e8bb2b29c0910fd4c8485524cd3e06fa729a7dabde863066d46a3cd5090",
+                        "version":  "1.0.8",
+                        "fingerprint":  "415c0e3f5e032fbc8ddd629e1e748546d5a29c3fc75497be40cb3992a2096ff0",
                         "folder":  "zack",
                         "exe":  "zack.exe",
-                        "notes":  "neu: desktop-widgets, mac-stile (klar, getönt, glas), über diesen pc, screenshot-vorschau, downloads-fächer, fokus, englisch und deutsch",
-                        "size":  5408845,
-                        "sha256":  "30555a057fb0d6566ef05bc129baf00bc95b3663eee7531ad5866dcea0fecb2e",
+                        "notes":  "einstellungen neu wie beim mac, animationen einstellbar, widgets heben sich, deutlich weniger cpu, nvidia-label weg",
+                        "size":  5417864,
+                        "sha256":  "421bb5bce47c0153b8740a34f35de4f3000da860a5116bded14b55a4ddae568c",
                         "parts":  [
                                       {
-                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.7/zack-1.0.7.zip",
-                                          "size":  2483678
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.8/zack-1.0.8.zip",
+                                          "size":  2486880
                                       }
                                   ],
                         "needsMsfs":  false,
