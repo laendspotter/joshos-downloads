@@ -72,28 +72,6 @@
                         "hinweis":  "dev build. schiebt programm-ordner auf eine andere platte, die muss danach immer dran sein."
                     },
                     {
-                        "id":  "zack",
-                        "name":  "zack",
-                        "desc":  "launcher + mac-look für windows",
-                        "type":  "app",
-                        "version":  "1.0.6",
-                        "fingerprint":  "9fe8fa21fc433eba5581fc6653d33e4a92c33d63769b5960f98d1b6e8ac2984f",
-                        "folder":  "zack",
-                        "exe":  "zack.exe",
-                        "notes":  "neue feder-animationen (insel, launchpad, kontrollzentrum, dock), neues ladescreen-preset mittellinie, launchpad-blur bis ganz unten, weniger cpu-last",
-                        "size":  5155106,
-                        "sha256":  "c2e191b13149073a687727fe7c7d5c80b223cae07eec417a645edee23c58684e",
-                        "parts":  [
-                                      {
-                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.6/zack-1.0.6.zip",
-                                          "size":  2393546
-                                      }
-                                  ],
-                        "needsMsfs":  false,
-                        "status":  "dev",
-                        "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
-                    },
-                    {
                         "id":  "wt9",
                         "name":  "WT9 Dynamic D-MHIJ",
                         "desc":  "WT9 Dynamic D-MHIJ für Microsoft Flight Simulator",
@@ -114,6 +92,28 @@
                         "needsMsfs":  false,
                         "status":  "",
                         "hinweis":  ""
+                    },
+                    {
+                        "id":  "zack",
+                        "name":  "zack",
+                        "desc":  "launcher + mac-look für windows",
+                        "type":  "app",
+                        "version":  "1.0.7",
+                        "fingerprint":  "fd032e8bb2b29c0910fd4c8485524cd3e06fa729a7dabde863066d46a3cd5090",
+                        "folder":  "zack",
+                        "exe":  "zack.exe",
+                        "notes":  "neu: desktop-widgets, mac-stile (klar, getönt, glas), über diesen pc, screenshot-vorschau, downloads-fächer, fokus, englisch und deutsch",
+                        "size":  5408845,
+                        "sha256":  "30555a057fb0d6566ef05bc129baf00bc95b3663eee7531ad5866dcea0fecb2e",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.7/zack-1.0.7.zip",
+                                          "size":  2483678
+                                      }
+                                  ],
+                        "needsMsfs":  false,
+                        "status":  "dev",
+                        "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
                     }
                 ]
 }
