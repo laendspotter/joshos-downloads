@@ -98,17 +98,17 @@
                         "name":  "zack",
                         "desc":  "launcher + mac-look für windows",
                         "type":  "app",
-                        "version":  "1.0.8",
-                        "fingerprint":  "415c0e3f5e032fbc8ddd629e1e748546d5a29c3fc75497be40cb3992a2096ff0",
+                        "version":  "1.0.9",
+                        "fingerprint":  "b7bfcdfa714b7722d84faa9287f56f1c334135ef36df5ea2ae57fde338781598",
                         "folder":  "zack",
                         "exe":  "zack.exe",
-                        "notes":  "einstellungen neu wie beim mac, animationen einstellbar, widgets heben sich, deutlich weniger cpu, nvidia-label weg",
-                        "size":  5417864,
-                        "sha256":  "421bb5bce47c0153b8740a34f35de4f3000da860a5116bded14b55a4ddae568c",
+                        "notes":  "widgets rasten ein (mit hilfslinien), 9 neue widgets: wetter, foto, timer, countdown, netz, weltuhr, jahr, ai-limits, akkus. dazu 8 fertige looks und eigener stil pro widget",
+                        "size":  5692436,
+                        "sha256":  "f151bd521bb06c135e61f4fb8c35bc02e3a0756a98501ee7098f874fe91b4a8a",
                         "parts":  [
                                       {
-                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.8/zack-1.0.8.zip",
-                                          "size":  2486880
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/zack-v1.0.9/zack-1.0.9.zip",
+                                          "size":  2580328
                                       }
                                   ],
                         "needsMsfs":  false,
