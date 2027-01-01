@@ -72,28 +72,6 @@
                         "hinweis":  "dev build. schiebt programm-ordner auf eine andere platte, die muss danach immer dran sein."
                     },
                     {
-                        "id":  "wt9",
-                        "name":  "WT9 Dynamic D-MHIJ",
-                        "desc":  "WT9 Dynamic D-MHIJ für Microsoft Flight Simulator",
-                        "type":  "msfs",
-                        "version":  "0.5.0",
-                        "fingerprint":  "496f6383055ecb3631bc770d7a16f86411b5761cab3ff20d0caa3982c5120ed7",
-                        "folder":  "hangar404-wt9dynamic",
-                        "exe":  null,
-                        "notes":  "neues vorschaubild, aussen nach fotos ueberarbeitet, hebel zum ziehen, cockpit nach fotos, fahrtmesser wie im handbuch",
-                        "size":  161923419,
-                        "sha256":  "d88bbb4e02674dc30c900b6561bdcc943b9cd3349eaf71c4d089ff915b477929",
-                        "parts":  [
-                                      {
-                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/wt9-v0.5.0/wt9-0.5.0.zip",
-                                          "size":  67063019
-                                      }
-                                  ],
-                        "needsMsfs":  false,
-                        "status":  "",
-                        "hinweis":  ""
-                    },
-                    {
                         "id":  "zack",
                         "name":  "zack",
                         "desc":  "launcher + mac-look für windows",
@@ -114,6 +92,28 @@
                         "needsMsfs":  false,
                         "status":  "dev",
                         "hinweis":  "dev build, noch wackelig. zack ist nicht signiert, windows warnt deshalb beim start. mit mac-skin belegt es die windows-taste neu. für windows 11 und 10 (ab 1809), getestet nur auf windows 11."
+                    },
+                    {
+                        "id":  "wt9",
+                        "name":  "WT9 Dynamic D-MHIJ",
+                        "desc":  "WT9 Dynamic D-MHIJ für Microsoft Flight Simulator",
+                        "type":  "msfs",
+                        "version":  "0.5.6",
+                        "fingerprint":  "e603403862d99f8b911ad4a01449147d45d761232bc011d00a0cc28c6c18f012",
+                        "folder":  "hangar404-wt9dynamic",
+                        "exe":  null,
+                        "notes":  "Haube neu: aussen glatt, Scheibenecken rund wie beim Original, dicker Rahmen innen geht mit auf. Winglet-Uebergang zum Fluegel gestrakt. Loch hinten unten zu, Pilot und Bugrad mittig. Kennzeichen flackert nicht mehr.",
+                        "size":  164264443,
+                        "sha256":  "884a763a8274a21e789747b7400d58d15fb250a0f0c59b402440e4a2f8484ca5",
+                        "parts":  [
+                                      {
+                                          "url":  "https://github.com/laendspotter/joshos-downloads/releases/download/wt9-v0.5.6/wt9-0.5.6.zip",
+                                          "size":  68471368
+                                      }
+                                  ],
+                        "needsMsfs":  false,
+                        "status":  "",
+                        "hinweis":  ""
                     }
                 ]
 }
